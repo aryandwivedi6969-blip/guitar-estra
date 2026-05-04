@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Guitar Estra - A bold, premium café experience. Fuel your vibe with our signature coffees, shakes, and snacks.">
+    <title>Guitar Estra | Fuel Your Vibe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-content">
+            <div class="loader-ring"></div>
+            <div class="loader-ring"></div>
+            <div class="loader-ring"></div>
+            <span class="loader-text">GUITAR ESTRA</span>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">GUITAR<span class="logo-accent">ESTRA</span></span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <canvas id="particleCanvas"></canvas>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="hero-subtitle animate-on-scroll" data-animation="fadeDown">⚡ WELCOME TO THE EXPERIENCE ⚡</p>
+            <h1 class="hero-title animate-on-scroll" data-animation="fadeUp">
+                <span class="title-line">Fuel Your Vibe.</span>
+                <span class="title-line title-accent">Taste the Power.</span>
+            </h1>
+            <p class="hero-desc animate-on-scroll" data-animation="fadeUp">Where bold flavors meet electric atmosphere. Every sip is a statement.</p>
+            <div class="hero-buttons animate-on-scroll" data-animation="fadeUp">
+                <a href="#menu" class="btn btn-primary" id="heroCtaBtn">
+                    <span>Explore Menu</span>
+                    <div class="btn-glow"></div>
+                </a>
+                <a href="#about" class="btn btn-outline">Our Story</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="section-header animate-on-scroll" data-animation="fadeUp">
+                <span class="section-tag">WHO WE ARE</span>
+                <h2 class="section-title">Born From <span class="text-accent">Rebellion</span></h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text animate-on-scroll" data-animation="fadeRight">
+                    <p class="about-lead">Guitar Estra isn't just a café — it's a <strong>movement</strong>. We shatter the ordinary and serve the extraordinary.</p>
+                    <p>Founded with a single mission: to create a space where coffee culture meets raw energy. Every bean is hand-selected, every recipe crafted with precision, and every moment designed to ignite your senses.</p>
+                    <p>Step inside and feel the voltage. This is where passion meets perfection.</p>
+                    <div class="about-signature">
+                        <div class="signature-line"></div>
+                        <span>Est. 2024</span>
+                    </div>
+                </div>
+                <div class="about-stats animate-on-scroll" data-animation="fadeLeft">
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="5000">0</div>
+                        <div class="stat-label">Cups Served Daily</div>
+                        <div class="stat-glow"></div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="50">0</div>
+                        <div class="stat-label">Signature Recipes</div>
+                        <div class="stat-glow"></div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="12">0</div>
+                        <div class="stat-label">Awards Won</div>
+                        <div class="stat-glow"></div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="98">0</div>
+                        <div class="stat-label">% Satisfaction</div>
+                        <div class="stat-glow"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu section" id="menu">
+        <div class="container">
+            <div class="section-header animate-on-scroll" data-animation="fadeUp">
+                <span class="section-tag">OUR MENU</span>
+                <h2 class="section-title">Crafted With <span class="text-accent">Power</span></h2>
+            </div>
+            <div class="menu-filters animate-on-scroll" data-animation="fadeUp">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="coffee">Coffee</button>
+                <button class="filter-btn" data-filter="shakes">Shakes</button>
+                <button class="filter-btn" data-filter="snacks">Snacks</button>
+            </div>
+            <div class="menu-grid">
+                <div class="menu-card animate-on-scroll" data-animation="fadeUp" data-category="coffee">
+                    <div class="menu-card-icon"><i class="fas fa-fire"></i></div>
+                    <h3 class="menu-card-title">Voltage Espresso</h3>
+                    <p class="menu-card-desc">Triple-shot espresso with a kick of dark chocolate and smoked vanilla.</p>
+                    <div class="menu-card-footer">
+                        <span class="menu-price">₹199</span>
+                        <span class="menu-badge">Bestseller</span>
+                    </div>
+                    <div class="menu-card-glow"></div>
+                </div>
+                <div class="menu-card animate-on-scroll" data-animation="fadeUp" data-category="coffee">
+                    <div class="menu-card-icon"><i class="fas fa-bolt"></i></div>
+                    <h3 class="menu-card-title">Thunder Brew</h3>
+                    <p class="menu-card-desc">Cold brew infused with caramel lightning and nitrogen finish.</p>
+                    <div class="menu-card-footer">
+                        <span class="menu-price">₹249</span>
+                        <span class="menu-badge hot">Hot</span>
+                    </div>
+                    <div class="menu-card-glow"></div>
+                </div>
+                <div class="menu-card animate-on-scroll" data-animation="fadeUp" data-category="coffee">
+                    <div class="menu-card-icon"><i class="fas fa-mug-hot"></i></div>
+                    <h3 class="menu-card-title">Midnight Latte</h3>
+                    <p class="menu-card-desc">Charcoal-infused latte with oat milk and midnight berry drizzle.</p>
+                    <div class="menu-card-footer">
+                        <span class="menu-price">₹229</span>
+                    </div>
+                    <div class="menu-card-glow"></div>
+                </div>
+                <div class="menu-card animate-on-scroll" data-animation="fadeUp" data-category="shakes">
+                    <div class="menu-card-icon"><i class="fas fa-blender"></i></div>
+                    <h3 class="menu-card-title">Storm Shake</h3>
+                    <p class="menu-card-desc">Thick chocolate shake with cookie crumble and electric blue whip.</p>
+                    <div class="menu-card-footer">
+                        <span class="menu-price">₹279</span>
+                        <span class="menu-badge">Popular</span>
+                    </div>
+                    <div class="menu-card-glow"></div>
+                </div>
+                <div class="menu-card animate-on-scroll" data-animation="fadeUp" data-category="shakes">
+                    <div class="menu-card-icon"><i class="fas fa-snowflake"></i></div>
+                    <h3 class="menu-card-title">Arctic Blast</h3>
+                    <p class="menu-card-desc">Frozen berry milkshake with vanilla ice cream and neon sprinkles.</p>
+                    <div class="menu-card-footer">
+                        <span class="menu-price">₹259</span>
+                    </div>
+                    <div class="menu-card-glow"></div>
+                </div>
+                <div class="menu-card animate-on-scroll" data-animation="fadeUp" data-category="shakes">
+                    <div class="menu-card-icon"><i class="fas fa-glass-whiskey"></i></div>
+                    <h3 class="menu-card-title">Nebula Frappe</h3>
+                    <p class="menu-card-desc">Galaxy-inspired frappe with matcha, lavender, and stardust glitter.</p>
+                    <div class="menu-card-footer">
+                        <span class="menu-price">₹299</span>
+                        <span class="menu-badge hot">New</span>
+                    </div>
+                    <div class="menu-card-glow"></div>
+                </div>
+                <div class="menu-card animate-on-scroll" data-animation="fadeUp" data-category="snacks">
+                    <div class="menu-card-icon"><i class="fas fa-pizza-slice"></i></div>
+                    <h3 class="menu-card-title">Rebel Panini</h3>
+                    <p class="menu-card-desc">Grilled panini with smoked turkey, pesto, and melted gruyère.</p>
+                    <div class="menu-card-footer">
+                        <span class="menu-price">₹349</span>
+                    </div>
+                    <div class="menu-card-glow"></div>
+                </div>
+                <div class="menu-card animate-on-scroll" data-animation="fadeUp" data-category="snacks">
+                    <div class="menu-card-icon"><i class="fas fa-cookie-bite"></i></div>
+                    <h3 class="menu-card-title">Dark Matter Brownie</h3>
+                    <p class="menu-card-desc">Double fudge brownie with sea salt and molten chocolate core.</p>
+                    <div class="menu-card-footer">
+                        <span class="menu-price">₹179</span>
+                        <span class="menu-badge">Bestseller</span>
+                    </div>
+                    <div class="menu-card-glow"></div>
+                </div>
+                <div class="menu-card animate-on-scroll" data-animation="fadeUp" data-category="snacks">
+                    <div class="menu-card-icon"><i class="fas fa-drumstick-bite"></i></div>
+                    <h3 class="menu-card-title">Power Wrap</h3>
+                    <p class="menu-card-desc">Protein-loaded chicken wrap with sriracha mayo and crispy onions.</p>
+                    <div class="menu-card-footer">
+                        <span class="menu-price">₹329</span>
+                    </div>
+                    <div class="menu-card-glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery section" id="gallery">
+        <div class="container">
+            <div class="section-header animate-on-scroll" data-animation="fadeUp">
+                <span class="section-tag">GALLERY</span>
+                <h2 class="section-title">The <span class="text-accent">Experience</span></h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item animate-on-scroll" data-animation="zoomIn">
+                    <img src="images/cafe_interior.png" alt="Guitar Estra Interior" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                        <span>Our Space</span>
+                    </div>
+                </div>
+                <div class="gallery-item animate-on-scroll" data-animation="zoomIn">
+                    <img src="images/coffee_art.png" alt="Signature Coffee" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                        <span>Latte Art</span>
+                    </div>
+                </div>
+                <div class="gallery-item animate-on-scroll" data-animation="zoomIn">
+                    <img src="images/milkshake.png" alt="Premium Shakes" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                        <span>Storm Shake</span>
+                    </div>
+                </div>
+                <div class="gallery-item animate-on-scroll" data-animation="zoomIn">
+                    <img src="images/snacks_platter.png" alt="Gourmet Snacks" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-expand"></i>
+                        <span>Snack Platter</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Lightbox -->
+        <div class="lightbox" id="lightbox">
+            <button class="lightbox-close" id="lightboxClose">&times;</button>
+            <button class="lightbox-prev" id="lightboxPrev"><i class="fas fa-chevron-left"></i></button>
+            <button class="lightbox-next" id="lightboxNext"><i class="fas fa-chevron-right"></i></button>
+            <img src="" alt="Lightbox" id="lightboxImg">
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials section" id="testimonials">
+        <div class="container">
+            <div class="section-header animate-on-scroll" data-animation="fadeUp">
+                <span class="section-tag">TESTIMONIALS</span>
+                <h2 class="section-title">What They <span class="text-accent">Say</span></h2>
+            </div>
+            <div class="testimonial-slider animate-on-scroll" data-animation="fadeUp">
+                <div class="testimonial-track" id="testimonialTrack">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="testimonial-text">"Guitar Estra is not just a café — it's an experience. The Voltage Espresso literally changed how I see coffee. Absolute powerhouse!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">RK</div>
+                            <div><strong>Rahul Kumar</strong><span>Coffee Enthusiast</span></div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="testimonial-text">"The ambiance is unreal. Dark, moody, with neon vibes that make you feel like you're in a cyberpunk movie. And the shakes? Out of this world!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">PS</div>
+                            <div><strong>Priya Sharma</strong><span>Food Blogger</span></div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+                        <p class="testimonial-text">"Best café in town, period. The Dark Matter Brownie is criminally good. I come here every single day now. Absolutely addicted."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">AJ</div>
+                            <div><strong>Arjun Joshi</strong><span>Regular Customer</span></div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="testimonial-text">"From the custom drinks to the electric atmosphere — Guitar Estra delivers on every front. This is how a modern café should feel."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">NM</div>
+                            <div><strong>Neha Mehta</strong><span>Designer</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-dots" id="testimonialDots"></div>
+                <div class="testimonial-nav">
+                    <button class="test-nav-btn" id="testPrev"><i class="fas fa-arrow-left"></i></button>
+                    <button class="test-nav-btn" id="testNext"><i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="section-header animate-on-scroll" data-animation="fadeUp">
+                <span class="section-tag">GET IN TOUCH</span>
+                <h2 class="section-title">Connect With <span class="text-accent">Us</span></h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info animate-on-scroll" data-animation="fadeRight">
+                    <div class="contact-info-card">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h4>Visit Us</h4>
+                            <p>42 Neon Street, Cyber District<br>New Delhi, India 110001</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-card">
+                        <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p>+91 98765 43210</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-card">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4>Email Us</h4>
+                            <p>hello@guitarestra.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-card">
+                        <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                        <div>
+                            <h4>Hours</h4>
+                            <p>Mon-Sun: 8:00 AM - 12:00 AM</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form animate-on-scroll" data-animation="fadeLeft" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="formName" required placeholder=" ">
+                        <label for="formName">Your Name</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="formEmail" required placeholder=" ">
+                        <label for="formEmail">Your Email</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="formPhone" placeholder=" ">
+                        <label for="formPhone">Phone (Optional)</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="formMessage" rows="4" required placeholder=" "></textarea>
+                        <label for="formMessage">Your Message</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full" id="formSubmitBtn">
+                        <span>Send Message</span>
+                        <div class="btn-glow"></div>
+                    </button>
+                    <div class="form-status" id="formStatus"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#hero" class="nav-logo">
+                        <span class="logo-icon">⚡</span>
+                        <span class="logo-text">GUITAR<span class="logo-accent">ESTRA</span></span>
+                    </a>
+                    <p>Where bold flavors meet electric vibes. Fuel your day with the power of Guitar Estra.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="#about">About Us</a>
+                    <a href="#menu">Our Menu</a>
+                    <a href="#gallery">Gallery</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Hours</h4>
+                    <p>Monday - Friday<br>8:00 AM - 12:00 AM</p>
+                    <p>Saturday - Sunday<br>9:00 AM - 1:00 AM</p>
+                </div>
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+                        <a href="#" class="social-icon" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Guitar Estra. All rights reserved. Crafted with ⚡ energy.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
